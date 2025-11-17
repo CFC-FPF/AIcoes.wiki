@@ -26,7 +26,48 @@
 
 ---
 
-## Frontend
+
+
+## File Structure
+```
+stock-predictor/
+├── frontend/
+│   ├── src/
+│   │   ├── App.tsx           (main component)
+│   │   ├── CompanySearch.tsx (search bar)
+│   │   ├── StockChart.tsx    (graph component)
+│   │   └── main.tsx          (entry point)
+│   ├── package.json
+│   └── index.html
+│
+├── backend/
+│   ├── index.ts              (Express server)
+│   ├── db.ts                 (PostgreSQL connection)
+│   ├── package.json
+│   └── .env                  (Supabase credentials)
+│
+├── ml/
+│   ├── predict.py            (Main prediction script)
+│   ├── train.py              (Train model once)
+│   ├── model.pkl             (Saved model)
+│   └── requirements.txt      (pandas, scikit-learn, yfinance)
+│
+└── README.md
+```
+
+## Data Flow
+```
+1. User types "AAPL" → Frontend fetch() → Backend
+2. Backend checks PostgreSQL (simple SELECT query)
+3. If no data: fetch from yfinance (free), store it
+4. Run: exec('python predict.py AAPL')
+5. Return JSON to frontend
+6. Display with recharts
+
+
+
+
+## Frontend - Specs
 
 ### React
 [Content about React usage in the project]
@@ -84,3 +125,8 @@
 
 ### No Flask
 [Content about why we're not using Flask]
+
+
+
+
+
