@@ -61,7 +61,7 @@
 [Content about Node's fetch]
 
 ### child_process
-[Content about running Python scripts from Node]
+ - To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
 
 ## Database
 
