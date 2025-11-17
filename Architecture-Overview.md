@@ -12,11 +12,12 @@
 - **Built-in fetch**
 - **child_process** - To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
 ## Database
-- **Supabase** - Handles PostgreSQL hosting
-- **4 simple tables** - Created manually via Supabase UI
+- **Supabase** 
 
 ## Python ML 
-- **scikit-learn** + **pandas** + **numpy**
+- **scikit-learn** - time series forecasting models, regression algorithms
+- **pandas** - Built-in functions for resampling, rolling windows, date handling
+- **numpy** - Arrays and matrices for mathematical operations 
 - **yfinance** - Free stock data
 - **No Flask** - Just scripts that print JSON to stdout
 
