@@ -28,7 +28,7 @@
 ---
 
 
-## Optimized Structure:
+## Structure:
 ```
 stock-predictor/
 ├── frontend/
@@ -73,8 +73,6 @@ stock-predictor/
 4. Run: exec('python predict.py AAPL')
 5. Return JSON to frontend
 6. Display with recharts
-
-
 
 
 ## Frontend - Specs
