@@ -28,32 +28,40 @@
 
 
 
-## File Structure
-```
 stock-predictor/
 ├── frontend/
 │   ├── src/
-│   │   ├── App.tsx           (main component)
-│   │   ├── CompanySearch.tsx (search bar)
-│   │   ├── StockChart.tsx    (graph component)
-│   │   └── main.tsx          (entry point)
-│   ├── package.json
-│   └── index.html
+│   │   ├── components/        # UI components
+│   │   ├── hooks/            # Custom React hooks
+│   │   ├── lib/              # API calls, utilities
+│   │   ├── App.tsx
+│   │   └── main.tsx
+│   └── [config files]
 │
 ├── backend/
-│   ├── index.ts              (Express server)
-│   ├── db.ts                 (PostgreSQL connection)
-│   ├── package.json
-│   └── .env                  (Supabase credentials)
+│   ├── src/
+│   │   ├── routes/           # Routes + logic (no separate controllers)
+│   │   │   ├── company.ts
+│   │   │   ├── stock.ts
+│   │   │   └── prediction.ts
+│   │   ├── services/         # Business logic, DB, Python calls
+│   │   │   ├── database.ts
+│   │   │   ├── stockData.ts
+│   │   │   └── mlBridge.ts
+│   │   └── index.ts
+│   └── [config files]
+│
+├── shared/
+│   └── types/               # Single source of TypeScript types
 │
 ├── ml/
-│   ├── predict.py            (Main prediction script)
-│   ├── train.py              (Train model once)
-│   ├── model.pkl             (Saved model)
-│   └── requirements.txt      (pandas, scikit-learn, yfinance)
+│   ├── main.py             # Single entry point
+│   ├── predictor.py        # Prediction logic
+│   ├── trainer.py          # Training logic
+│   └── requirements.txt
 │
-└── README.md
-```
+└── [root config files]
+...
 
 ## Data Flow
 ```
