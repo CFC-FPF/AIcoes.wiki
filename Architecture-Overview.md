@@ -24,45 +24,46 @@
 - [**yfinance**](#yfinance) - Free stock data
 - [**No Flask**](#no-flask) - Just scripts that print JSON to stdout
 
+
 ---
 
 
-### Python ML
-
-`stock-predictor/`
-`├── frontend/`
-`│   ├── src/`
-`│   │   ├── components/        # UI components`
-`│   │   ├── hooks/            # Custom React hooks`
-`│   │   ├── lib/              # API calls, utilities`
-`│   │   ├── App.tsx`
-`│   │   └── main.tsx`
-`│   └── [config files]`
-`│`
-`├── backend/`
-`│   ├── src/`
-`│   │   ├── routes/           # Routes + logic (no separate controllers)`
-`│   │   │   ├── company.ts`
-`│   │   │   ├── stock.ts`
-`│   │   │   └── prediction.ts`
-`│   │   ├── services/         # Business logic, DB, Python calls`
-`│   │   │   ├── database.ts`
-`│   │   │   ├── stockData.ts`
-`│   │   │   └── mlBridge.ts`
-`│   │   └── index.ts`
-`│   └── [config files]`
-`│`
-`├── shared/`
-`│   └── types/               # Single source of TypeScript types`
-`│`
-`├── ml/`
-`│   ├── main.py             # Single entry point`
-`│   ├── predictor.py        # Prediction logic`
-`│   ├── trainer.py          # Training logic`
-`│   └── requirements.txt`
-`│`
-`└── [root config files]`
-...
+## Optimized Structure:
+```
+stock-predictor/
+├── frontend/
+│   ├── src/
+│   │   ├── components/        # UI components
+│   │   ├── hooks/            # Custom React hooks
+│   │   ├── lib/              # API calls, utilities
+│   │   ├── App.tsx
+│   │   └── main.tsx
+│   └── [config files]
+│
+├── backend/
+│   ├── src/
+│   │   ├── routes/           # Routes + logic (no separate controllers)
+│   │   │   ├── company.ts
+│   │   │   ├── stock.ts
+│   │   │   └── prediction.ts
+│   │   ├── services/         # Business logic, DB, Python calls
+│   │   │   ├── database.ts
+│   │   │   ├── stockData.ts
+│   │   │   └── mlBridge.ts
+│   │   └── index.ts
+│   └── [config files]
+│
+├── shared/
+│   └── types/               # Single source of TypeScript types
+│
+├── ml/
+│   ├── main.py             # Single entry point
+│   ├── predictor.py        # Prediction logic
+│   ├── trainer.py          # Training logic
+│   └── requirements.txt
+│
+└── [root config files]
+```
 
 ## Data Flow
 ```
