@@ -12,7 +12,7 @@
 - [**Express**](#express)
 - [**node-postgres**](#node-postgres)
 - [**Built-in fetch**](#built-in-fetch)
-- [**child_process**](#child_process) - To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
+- [**child_process**](#child_process)
 
 ### Database
 - [**Supabase**](#supabase)
