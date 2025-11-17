@@ -3,7 +3,7 @@
 ## Frontend
 - **React** + **TypeScript** + **Tailwind**
 - **Fetch API** 
-- **recharts** 
+- [[**recharts** ]]
 
 ## Backend
 - **Node.js** + **TypeScript** 
