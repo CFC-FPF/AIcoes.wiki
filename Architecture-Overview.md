@@ -2,17 +2,15 @@
 
 ## Frontend
 - **React** + **TypeScript** + **Tailwind**
-- **Fetch API** - Built into browsers, no axios needed!
-- **recharts** - For the graph (lightest option)
-- **No state management library** - Just useState and props
+- **Fetch API** 
+- **recharts** 
 
 ## Backend
 - **Node.js** + **TypeScript** 
-- **Express** - You need this for routing
-- **node-postgres (pg)** - Direct PostgreSQL connection
-- **Built-in fetch** (Node 18+) - No axios needed!
-- **child_process** - To run Python scripts
-
+- **Express**
+- **node-postgres**
+- **Built-in fetch**
+- **child_process** - To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
 ## Database
 - **Supabase** - Handles PostgreSQL hosting
 - **4 simple tables** - Created manually via Supabase UI
