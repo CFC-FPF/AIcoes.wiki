@@ -1,59 +1,33 @@
-# MVP Architecture
+# Tech Stack Wiki
 
 ## Frontend
-- **React** + **TypeScript** + **Tailwind**
-- **Fetch API** 
-- [[**recharts** ]]
+- [**React**](./frontend/react.md) + [**TypeScript**](./frontend/typescript.md) + [**Tailwind**](./frontend/tailwind.md)
+- [**Fetch API**](./frontend/fetch-api.md)
+- [**Recharts**](./frontend/recharts.md)
 
 ## Backend
-- **Node.js** + **TypeScript** 
-- **Express**
-- **node-postgres**
-- **Built-in fetch**
-- **child_process** - To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
+- [**Node.js**](./backend/nodejs.md) + [**TypeScript**](./backend/typescript.md)
+- [**Express**](./backend/express.md)
+- [**node-postgres**](./backend/node-postgres.md)
+- [**Built-in fetch**](./backend/fetch.md)
+- [**child_process**](./backend/child-process.md) - To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
+
 ## Database
-- **Supabase** 
+- [**Supabase**](./database/supabase.md)
 
-## Python ML 
-- **scikit-learn** - time series forecasting models, regression algorithms
-- **pandas** - Built-in functions for resampling, rolling windows, date handling
-- **numpy** - Arrays and matrices for mathematical operations 
-- **yfinance** - Free stock data
-- **No Flask** - Just scripts that print JSON to stdout
+## Python ML
+- [**scikit-learn**](./python-ml/scikit-learn.md) - Time series forecasting models, regression algorithms
+- [**pandas**](./python-ml/pandas.md) - Built-in functions for resampling, rolling windows, date handling
+- [**numpy**](./python-ml/numpy.md) - Arrays and matrices for mathematical operations
+- [**yfinance**](./python-ml/yfinance.md) - Free stock data
+- [**No Flask**](./python-ml/no-flask.md) - Just scripts that print JSON to stdout
 
+## Data Sources
+- [**Yahoo Finance API**](./data-sources/yahoo-finance.md) - Historical and real-time stock data
+- [**Alpha Vantage**](./data-sources/alpha-vantage.md) - Alternative free stock data API
+- [**SEC EDGAR**](./data-sources/sec-edgar.md) - Company filings and information
 
-## File Structure
-```
-stock-predictor/
-├── frontend/
-│   ├── src/
-│   │   ├── App.tsx           (main component)
-│   │   ├── CompanySearch.tsx (search bar)
-│   │   ├── StockChart.tsx    (graph component)
-│   │   └── main.tsx          (entry point)
-│   ├── package.json
-│   └── index.html
-│
-├── backend/
-│   ├── index.ts              (Express server)
-│   ├── db.ts                 (PostgreSQL connection)
-│   ├── package.json
-│   └── .env                  (Supabase credentials)
-│
-├── ml/
-│   ├── predict.py            (Main prediction script)
-│   ├── train.py              (Train model once)
-│   ├── model.pkl             (Saved model)
-│   └── requirements.txt      (pandas, scikit-learn, yfinance)
-│
-└── README.md
-```
-
-## Data Flow
-```
-1. User types "AAPL" → Frontend fetch() → Backend
-2. Backend checks PostgreSQL (simple SELECT query)
-3. If no data: fetch from yfinance (free), store it
-4. Run: exec('python predict.py AAPL')
-5. Return JSON to frontend
-6. Display with recharts
+## DevOps
+- [**Vercel**](./devops/vercel.md) - Frontend hosting
+- [**Railway**](./devops/railway.md) - Backend hosting
+- [**GitHub Actions**](./devops/github-actions.md) - CI/CD pipeline
