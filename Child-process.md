@@ -1,1 +1,0 @@
-- To run Python scripts - Instead of setting up a separate Python web server (Flask), you simply run Python scripts directly from Node.js
