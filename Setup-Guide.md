@@ -1,9 +1,9 @@
 # Setup Guide
 
 ## Prerequisites
-- Node.js v18+
-- Python 3.9+
-- [Database] installed
+- Node.js 
+- Python 
+- [Supabase](https://supabase.com/ui/docs/getting-started/quickstart)
 - API keys for: [list APIs]
 
 ## Installation Steps
