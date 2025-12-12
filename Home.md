@@ -3,6 +3,7 @@
 Welcome to the technical documentation for Aições.
 
 ## Quick Links
+- [[MVP Definition]]
 - [[Architecture Overview]]
 - [[Setup Guide]]
 - [[Data Sources]]
