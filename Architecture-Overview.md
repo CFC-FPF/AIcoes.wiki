@@ -135,6 +135,31 @@ stock-predictor/
 [Content about why we're not using Flask]
 
 
+## Data Pipeline (Predictions & Database)
+...
+
+1. User searches "AAPL"
+           ↓
+2. Node.js backend receives request
+           ↓
+3. Check Supabase: "Are predictions fresh?"
+           ↓
+   ┌───────┴───────┐
+   YES             NO
+   ↓               ↓
+4a. Return      4b. Run Python script:
+    cached          - Fetch 60 days history (yfinance)
+    data            - Train simple model (scikit-learn)
+                    - Predict next 5 days
+                    - Output JSON
+           ↓
+5. Node.js reads JSON output
+           ↓
+6. Insert/update predictions in Supabase
+           ↓
+7. Return predictions to frontend
+           ↓
+8. StockChart displays them (already works!)
 
 
 
